@@ -1,5 +1,5 @@
 // Jadualku service worker: simpan fail app supaya boleh dibuka tanpa internet.
-const CACHE = 'jadualku-v5';
+const CACHE = 'jadualku-v6';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
