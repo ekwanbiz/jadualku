@@ -274,7 +274,7 @@ function utama(){
   const sedang=mula<=m;
   const k=sedang?'SEDANG BERLANGSUNG':(mula-m<=60?'SETERUSNYA · '+(mula-m)+' MINIT LAGI':'SETERUSNYA · '+jam(s.mula).toUpperCase());
   const pct=sedang?Math.round((m-mula)/(min(s.tamat)-mula)*100):0;
-  box=`<div class="next"><div style="flex:1"><span class="k">${esc(k)}</span><b>${esc(s.sub)}</b><div style="font-size:13px;font-weight:600">Kelas ${esc(s.kel)} · ${esc(jam(s.mula))} – ${esc(jam(s.tamat))}</div>${sedang?`<div class="bar"><i style="width:${pct}%"></i></div>`:''}</div><div class="ic">${IK[j].replace('width="22" height="22"','width="32" height="32"')}</div></div>`;
+  box=`<div class="next"><div style="flex:1"><span class="k">${esc(k)}</span><b>${esc(s.sub)}</b><div style="font-size:14px;font-weight:600">Kelas ${esc(s.kel)}</div><div style="font-size:13px;font-weight:600;opacity:.9;margin-top:2px;white-space:nowrap">${esc(jam(s.mula))} – ${esc(jam(s.tamat))}</div>${sedang?`<div class="bar"><i style="width:${pct}%"></i></div>`:''}</div><div class="ic">${IK[j].replace('width="22" height="22"','width="32" height="32"')}</div></div>`;
   senarai=senarai.slice(1);$('uTitle').textContent='Kelas Akan Datang';
  }else{
   let d=h,n=0,jumpa=[];do{d=(d+1)%7;n++;if(sekolah(d))jumpa=susun(d)}while(!jumpa.length&&n<7);
